@@ -1,0 +1,74 @@
+# 🚀 GUIDE DE DÉPLOIEMENT — Superette Manager Demo
+# =====================================================
+# Suivez ces étapes dans l'ordre exact
+
+## ÉTAPE 1 — Créer un compte GitHub (gratuit)
+# ─────────────────────────────────────────────
+# 1. Allez sur : https://github.com
+# 2. Cliquez "Sign up"
+# 3. Créez votre compte
+
+
+## ÉTAPE 2 — Créer un repo PRIVÉ sur GitHub
+# ──────────────────────────────────────────
+# 1. Sur GitHub, cliquez le "+" en haut à droite
+# 2. "New repository"
+# 3. Nom : superette-manager (ou ce que vous voulez)
+# 4. ⚠️ IMPORTANT : choisissez "Private" (pas Public!)
+# 5. Cliquez "Create repository"
+
+
+## ÉTAPE 3 — Uploader vos fichiers sur GitHub
+# ────────────────────────────────────────────
+# Option simple (sans git) :
+# 1. Dans votre repo GitHub, cliquez "uploading an existing file"
+# 2. Glissez-déposez ces 3 fichiers :
+#    - app.py
+#    - demo_data.py
+#    - requirements.txt
+# 3. Cliquez "Commit changes"
+
+
+## ÉTAPE 4 — Créer un compte Streamlit Cloud (gratuit)
+# ──────────────────────────────────────────────────────
+# 1. Allez sur : https://streamlit.io/cloud
+# 2. Cliquez "Sign up" → Connectez avec votre compte GitHub
+# 3. Autorisez Streamlit à accéder à GitHub
+
+
+## ÉTAPE 5 — Déployer l'app
+# ─────────────────────────
+# 1. Sur Streamlit Cloud, cliquez "New app"
+# 2. Choisissez votre repo : superette-manager
+# 3. Branch : main
+# 4. Main file path : app.py
+# 5. Cliquez "Deploy!"
+# 6. Attendez 2-3 minutes...
+# 7. Vous obtenez un lien du genre :
+#    https://votre-username-superette-manager.streamlit.app
+
+
+## ÉTAPE 6 — Votre lien public est prêt ! 🎉
+# ────────────────────────────────────────────
+# → Partagez ce lien dans votre portfolio
+# → Votre code reste PRIVÉ sur GitHub
+# → La démo est PUBLIQUE et accessible à tous
+
+
+## ℹ️ INFORMATIONS IMPORTANTES
+# ─────────────────────────────
+# ✅ Gratuit à 100% (GitHub Private + Streamlit Cloud)
+# ✅ Code source caché (repo privé)
+# ✅ Démo toujours en ligne
+# ✅ Données fictives (personne ne voit vos vraies données)
+# ⚠️ Sur Streamlit Cloud gratuit : la base de données repart
+#    à zéro après quelques heures d'inactivité (c'est normal
+#    pour une démo, les données fictives sont recréées auto)
+
+
+## 🔒 SÉCURITÉ DE VOTRE CODE SOURCE ORIGINAL
+# ───────────────────────────────────────────
+# Votre vraie application (avec database.py, caisse_view.py, etc.)
+# N'est PAS dans ce repo GitHub.
+# Ce repo contient UNIQUEMENT la version démo simplifiée.
+# Votre code source complet reste sur votre PC uniquement.
